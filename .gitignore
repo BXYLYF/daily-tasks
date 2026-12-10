@@ -1,0 +1,9 @@
+# 个人任务数据，绝不上传
+tasks.txt
+tasks.txt.tmp
+history.txt
+
+# 编译、打包生成的东西（安装包放在 GitHub 的 Releases 里）
+*.exe
+*.o
+dist/
